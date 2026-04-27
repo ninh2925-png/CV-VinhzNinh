@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Đặc Biệt</title>
+    <style>
+        /* Tạo nền gradient cho lung linh */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 100%);
+            color: #333;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            width: 90%;
+            max-width: 400px;
+            transition: transform 0.3s ease;
+        }
+
+        /* Tiêu đề màu hồng theo yêu cầu */
+        h1 {
+            color: #ff69b4; 
+            font-size: 24px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            color: #7b1fa2;
+            font-size: 18px;
+            margin-top: 0;
+        }
+
+        input {
+            padding: 12px;
+            width: 80%;
+            margin-top: 15px;
+            border: 2px solid #fce4ec;
+            border-radius: 10px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            border-color: #ff69b4;
+        }
+
+        button {
+            padding: 10px 25px;
+            margin-top: 15px;
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        button:hover {
+            background-color: #ff4081;
+            transform: scale(1.05);
+        }
+
+        #cv {
+            text-align: left;
+            line-height: 1.6;
+        }
+
+        #cv h1, #cv h2 {
+            text-align: center;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #ad1457;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box" id="loginBox">
+    <h2>🔐 Nhập mật khẩu</h2>
+    <p style="font-size: 0.9em; color: #666;"></p>
+    <input type="password" id="pass" placeholder="Mật khẩu là gì nhỉ?">
+    <br>
+    <button onclick="checkPass()">Mở Khóa ❤️</button>
+</div>
+
+<div class="box" id="cv" style="display:none;">
+    <h1>HỒ SƠ ỨNG TUYỂN</h1>
+    <h2>TRỢ LÝ XÁCH ĐỒ</h2>
+    <hr style="border: 0.5px solid #fce4ec; margin: 20px 0;">
+
+    <p><span class="info-label">Họ tên:</span> Vũ Vĩnh Ninh</p>
+    <p><span class="info-label">Học vấn:</span> Đang mài đũa chờ ngày tốt nghiệp</p>
+    <p><span class="info-label">Ngôn ngữ:</span> Anh, Việt, Hàn, Nhật (và tiếng "yêu")</p>
+
+    <p><span class="info-label">Kỹ năng đặc biệt:</span></p>
+    <ul>
+        <li>Cầm đồ chuyên nghiệp (kiêm luôn cầm tay người đẹp).</li>
+        <li>Thành thạo ôm, hôn các kiểu và dỗ dành.</li>
+    </ul>
+    
+    <p style="text-align: center; font-style: italic; color: #ff69b4; margin-top: 20px;">
+        "Rất mong được sếp duyệt hồ sơ!"
+    </p>
+</div>
+
+<script>
+function checkPass() {
+    let pass = document.getElementById("pass").value;
+
+    // Giữ nguyên pass cũ của bạn
+    if(pass === "2505") {
+        document.getElementById("loginBox").style.display = "none";
+        document.getElementById("cv").style.display = "block";
+    } else {
+        alert("Sai mật khẩu rồi! Không phải người quen thì đừng hòng xem nha 😏");
+    }
+}
+</script>
+
+</body>
+</html>
